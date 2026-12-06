@@ -1,0 +1,668 @@
+image,label,source
+data/drive-download-20240530T171920Z-001/Miner/1026.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1299.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/name165.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Phoma/556.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Rust/name72.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C2P39H2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro220.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro100.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Healthy/1382.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C2P19E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/C12P36H2.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Rust/1452.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1216.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/C9P8E1.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Rust/C6P20H2.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Rust/1533.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/C12P13E1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/C9P31E1.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/916.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1370.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C1P1H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C11P25H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1396.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/C7P25H1.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/183.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro93.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C7P18E1.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro184.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C4P37H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1138.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C6P25E2.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C11P19E1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1332.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/name200.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/760.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C1P31H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C6P12E2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/727.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/887.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/C10P21E1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro251.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C7P30H1.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/946.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1270.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/395.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Healthy/1198.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/880.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro68.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/596.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/name191.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C11P19H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1078.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Miner/915.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1440.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C1P9H1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/1197.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/C3P28H2.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/918.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro53.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1150.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C5P12E2.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/613.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Phoma/516.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C1P28H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C2P6H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/324.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C5P9H1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/C7P28E2.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/170.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C4P26E1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro197.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/949.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro0.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C1P22H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1453.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C1P32E1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name167.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/224.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/661.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/C2P38H2.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C6P14H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C11P5E1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/530.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Healthy/C9P23E2.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Miner/1115.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C7P8H1.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name271.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/name91.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1193.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/257.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Miner/858.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/2.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Phoma/524.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Miner/912.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/name98.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro43.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/1557.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Rust/C4P39E2.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/C12P15H1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C4P11E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/name67.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name305.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro124.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1099.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/305.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/136.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/name33.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro17.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Phoma/566.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name156.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1004.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C5P25E1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/699.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/600.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Healthy/1392.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/C8P24E1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C4P23H2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/C4P20H2.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Phoma/637.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Healthy/C6P14H1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1182.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/1525.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name175.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C4P12E1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/1507.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro172.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/616.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C7P18H1.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C9P20H2.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/854.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1113.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Healthy/C6P20E1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/183.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C6P21H2.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C2P18H1.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/name239.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Phoma/557.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C3P30H2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/1545.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C2P24H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C9P21H2.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C1P27E1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C11P38H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/540.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C9P28H2.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/C1P33H2.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/C3P12E1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/1523.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/497.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1594.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1038.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C11P36H2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Miner/1071.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Healthy/1048.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C5P27H1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Phoma/644.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1599.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C12P8E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/175.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro232.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Miner/687.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Healthy/585.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro167.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/1514.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C11P25E2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1635.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Phoma/287.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Miner/39.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/764.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Phoma/626.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C9P5E2.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/name316.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name215.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro213.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name5.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/1174.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/1178.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/589.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/C11P36H2.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C1P35E2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Phoma/309.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Phoma/657.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/625.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C10P39H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1215.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/966.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Phoma/417.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/199.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/1538.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/C7P28E1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C5P4H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C5P33H1.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name125.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/780.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1377.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Healthy/813.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/227.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Rust/1517.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C5P32E1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/712.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/751.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C5P7E2.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Phoma/387.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro1.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Healthy/C1P1H1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/C11P27H1.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Phoma/609.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C4P10E1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C8P28E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro47.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro204.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1360.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Rust/name116.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Phoma/461.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Rust/1618.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1645.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C7P21H2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/212.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Phoma/544.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/832.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/C9P27E1.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/713.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Phoma/431.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro11.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Healthy/C11P34H1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Miner/1437.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/483.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/1597.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/1384.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Phoma/380.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Rust/C10P26H2.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/401.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C4P38E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro178.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro232.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C5P9E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/795.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/C1P12E1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C10P34E2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/791.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1598.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/name92.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/418.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/1121.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C1P24H1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C9P37H2.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/C3P37E1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/1386.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Miner/878.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Phoma/482.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Rust/name254.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/602.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/175.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/38.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Healthy/189.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Phoma/406.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/121.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Rust/name251.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/C8P24H1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/533.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/name9.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Miner/1087.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Healthy/C1P7H1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/751.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Phoma/360.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1491.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/1549.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/747.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Phoma/444.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Rust/C8P24H2.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name210.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/name57.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C5P31H1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Miner/1294.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/1589.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C7P2H1.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C12P9H2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Miner/49.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/898.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro28.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro253.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Phoma/255.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Healthy/765.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C10P26H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C8P23E1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C9P17E2.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/583.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/1614.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Miner/948.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/name65.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro248.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C2P19H2.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C8P38E2.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Miner/1233.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/1031.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1228.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C11P35H2.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/80.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Rust/1042.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Miner/805.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Healthy/1124.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C12P4E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Miner/1500.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C3P31H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/313.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/name120.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1346.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/44.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Rust/C4P27E2.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro252.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/321.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/209.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C3P19E1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/67.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Healthy/964.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1265.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro3.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Miner/78.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Miner/1073.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Miner/233.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Miner/983.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/839.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/84.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C5P38H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1320.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Phoma/664.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1121.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/719.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/1059.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/574.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Miner/84.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/C4P12H2.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/C5P12H2.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/1443.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C4P16H2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/157.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1224.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1412.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C3P20E1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/972.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C5P6E1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name160.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C3P26E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Miner/46.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C1P15E2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/C1P31H2.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Rust/C10P20H1.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1448.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/13.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/185.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Rust/1511.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/752.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/C3P29E1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C7P33E2.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro83.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Healthy/1060.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/368.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/name140.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name304.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1421.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C8P16E1.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/C3P14H2.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C11P10H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C11P14E2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Miner/31.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name32.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1610.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/0.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/500.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C4P39H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/52.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/812.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name276.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/1565.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Rust/C7P25E1.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C5P17H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/514.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/117.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C12P15E2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C8P25H1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1019.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/1305.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Phoma/786.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name18.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C6P5H2.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/1028.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/930.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Rust/C9P7H1.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/830.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro65.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro125.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name49.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Phoma/627.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Healthy/C6P29E2.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C10P22H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C6P14H1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Phoma/481.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Phoma/274.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1528.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C3P10H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/664.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro74.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C10P7H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C2P8H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1077.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C5P6H1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/19.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name61.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/415.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Healthy/917.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/1522.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C6P8H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C10P30H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C7P24E1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name226.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/538.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name22.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/697.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/525.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/1646.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1330.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro0.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/685.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C12P18H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/460.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/962.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C6P34E1.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Miner/893.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/476.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro202.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Rust/name119.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name267.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/208.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Miner/1003.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Healthy/1181.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro19.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro12.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Phoma/526.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Miner/237.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Phoma/463.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name290.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1199.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1653.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C7P29H1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/name142.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Phoma/476.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Miner/954.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/1539.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/53.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1243.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/name308.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1048.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/934.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C11P31H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name8.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C9P38H2.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/1037.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C10P5H2.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/282.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/C1P15H2.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Miner/35.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Phoma/440.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C7P23E1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro128.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C1P25E2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Phoma/613.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Rust/C9P37H1.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/805.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/131.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C5P13E1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C1P34E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro195.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C5P10E2.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C6P14E2.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/C11P24H2.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C4P38E2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro180.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Phoma/607.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro193.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/C1P40H2.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro127.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Healthy/188.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro78.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name315.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Miner/875.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name131.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/688.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C1P6H1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/C6P34H2.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/C6P12E2.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1108.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Healthy/C5P31H1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Miner/1137.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro256.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C5P38E2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1128.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/23.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C1P38E2.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C8P16H2.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Phoma/347.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name225.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C11P12H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/581.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/897.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Rust/name299.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name152.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C8P18E1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/name303.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name209.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C10P33H2.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/name162.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C11P13H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/371.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/447.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/name86.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Miner/1339.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1578.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/1381.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/C9P7E2.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C12P3H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C11P34H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C11P18E1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C7P11E2.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/name77.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/208.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C3P7E1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1536.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1002.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1511.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Phoma/349.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro67.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1531.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C10P20E2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C4P39E2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name34.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Miner/1105.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Phoma/16.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Healthy/1049.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/885.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1626.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/163.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C10P15H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/414.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C3P26H2.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C6P12E1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C8P16H1.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Phoma/259.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro241.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/97.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Healthy/C12P16E1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro208.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C10P4E2.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/970.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Miner/855.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C3P7H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1282.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name106.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Rust/1530.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Phoma/452.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Healthy/777.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Phoma/356.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Phoma/555.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Healthy/C10P8E1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Phoma/282.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1043.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/677.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/876.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Healthy/1243.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/302.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C3P26H1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Miner/1270.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1081.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1622.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/486.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro239.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Rust/name28.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/110.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/744.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C1P5H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C4P24E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Miner/895.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/650.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/145.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1403.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro132.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Phoma/710.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/551.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Phoma/451.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1209.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Phoma/397.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Phoma/551.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C5P21E2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1572.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro34.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name300.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1446.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Rust/C5P38H2.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro8.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/bicho_mineiro188.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name244.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Healthy/C10P3H2.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/1291.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/918.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/C5P13H2.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/C11P36H1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name269.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Miner/1035.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/C10P35E2.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C8P4H2.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1378.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro170.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/1493.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/1191.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Rust/147.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C12P15H1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C6P35H1.jpg,nodisease,drive
+data/drive-download-20240530T171920Z-001/Healthy/C2P30E1.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/516.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/878.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Rust/C3P25H2.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/800.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Miner/1277.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro215.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C2P33E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/1400.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1326.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1523.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/242.jpg,phoma,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/1335.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Healthy/C9P6H2.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/615.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/C4P15H2.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Miner/837.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/name131.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C11P32H2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Phoma/675.jpg,phoma,cld
+data/drive-download-20240530T171920Z-001/Rust/name3.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/8.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/1606.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C10P1H1.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1071.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Miner/1300.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Phoma/785.jpg,phoma,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/name88.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/1158.jpg,miner,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro67.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/794.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Rust/1608.jpg,rust,drive
+data/drive-download-20240530T171920Z-001/Healthy/1222.jpg,nodisease,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C1P19E2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C6P33E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Miner/bicho_mineiro54.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C1P21E2.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/1590.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C2P3E1.jpg,nodisease,cld
+data/drive-download-20240530T171920Z-001/Phoma/352.jpg,phoma,drive
+data/drive-download-20240530T171920Z-001/Miner/1159.jpg,miner,drive
+data/drive-download-20240530T171920Z-001/Rust/name287.jpg,rust,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/155.jpg,rust,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/724.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/988.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/762.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Miner/864.jpg,miner,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Rust/C2P19H1.jpg,rust,cld
+data/drive-download-20240530T171920Z-001/Miner/1343.jpg,miner,drive
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C12P8H1.jpg,nodisease,cld
+data/Coffee Leaf Diseases/Coffee leaf Diseases/Healthy/C11P6E1.jpg,nodisease,cld

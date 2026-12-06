@@ -1,0 +1,21 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset & artifacts
+data/
+models/*.h5
+models/*.keras
+models/*.tflite
+*.png
+*.jpg
+
+# Environment & OS
+.env
+.DS_Store
+Thumbs.db

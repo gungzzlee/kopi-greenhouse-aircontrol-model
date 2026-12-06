@@ -1,0 +1,15 @@
+Model Arch    : mobilenetv2
+Class Order   : ['miner', 'nodisease', 'phoma', 'rust']
+Test Accuracy : 95.49%
+Test Loss     : 0.3264
+
+              precision    recall  f1-score   support
+
+       miner     1.0000    1.0000    1.0000        72
+   nodisease     0.9237    0.9397    0.9316       116
+       phoma     1.0000    1.0000    1.0000        48
+        rust     0.9402    0.9244    0.9322       119
+
+    accuracy                         0.9549       355
+   macro avg     0.9660    0.9660    0.9660       355
+weighted avg     0.9550    0.9549    0.9549       355
